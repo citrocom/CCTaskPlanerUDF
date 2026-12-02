@@ -1,0 +1,6 @@
+# normalize line endings; check out AutoIt scripts with CRLF on Windows
+* text=auto
+*.au3 text eol=crlf
+*.md text eol=lf
+LICENSE text
+NOTICE text

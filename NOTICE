@@ -1,0 +1,34 @@
+CCTaskPlanerUDF
+Copyright (C) 2026 Markus Debus, CITRO Computer
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version (GPL-3.0-or-later).
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License (file LICENSE) for more details.
+
+--------------------------------------------------------------------------
+Additional terms under section 7 of the GNU GPL version 3
+--------------------------------------------------------------------------
+
+As permitted by GPL-3.0 section 7(b), the following author attribution is
+a required legal notice and must be preserved. You may not remove it from
+the source files, the documentation, or the "Appropriate Legal Notices"
+displayed by works containing (or derived from) this software:
+
+    "Includes / based on CCTaskPlanerUDF by Markus Debus (CITRO Computer)
+     https://github.com/citrocom/CCTaskPlanerUDF"
+
+--------------------------------------------------------------------------
+Acknowledgements / prior work
+--------------------------------------------------------------------------
+
+This UDF is a modern rewrite based on earlier work by the AutoIt community:
+  - taskplanerCOM UDF by allow2010
+  - prior work by Veronesi
+  - AutoIt forum thread:
+    https://www.autoitscript.com/forum/topic/135994-taskplanner-udf/

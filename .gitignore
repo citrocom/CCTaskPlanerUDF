@@ -1,0 +1,28 @@
+# AutoIt / AutoIt3Wrapper build artifacts
+*.exe
+*.a3x
+*.zip
+
+# AutoIt3Wrapper intermediate/backup files
+*_Stripped.au3
+*.bak
+Backup/
+*_obfuscated.au3
+Obfuscator.log
+AutoIt3Wrapper.log
+*_ScriptBackup/
+
+# Tidy / Au3Check output
+*.tidy.bak
+
+# editor / OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+.vscode/
+*.user
+
+# temporary test exports (e.g. from _CCTaskExportXml)
+*.xml.tmp
+CCTaskB_export.xml
