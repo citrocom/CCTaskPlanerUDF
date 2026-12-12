@@ -12,7 +12,8 @@
 ;                  (Schedule.Service). Manages tasks and task folders: create, delete,
 ;                  start, stop, enable/disable, query, list and XML export/import.
 ; Author ........: Markus Debus (CITRO Computer)
-; Based on ......: taskplanerCOM UDF (allow2010) and prior work by Veronesi
+; History .......: successor of the author's own taskplanerCOM UDF (AutoIt forum user
+;                  allow2010), which built on prior work by Veronesi
 ;                  http://www.autoitscript.com/forum/topic/135994-taskplanner-udf/
 ; Remarks .......: This is a UDF (#include-once) and is not compiled on its own.
 ;                  Version directives (Res_FileVersion/Res_ProductVersion etc.) belong in

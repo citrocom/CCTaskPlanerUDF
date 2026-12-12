@@ -5,7 +5,7 @@ Task Scheduler 2.0 COM interface (`Schedule.Service`). It lets you create,
 delete, start, stop, enable/disable, query and list tasks and task folders,
 and export/import task definitions as XML.
 
-It is a modern rewrite of the original `taskplanerCOM` UDF. A
+It is a modern rewrite of the author's own earlier `taskplanerCOM` UDF. A
 **compatibility layer** (`taskplanerCOM.au3`) is included that provides the
 old function names unchanged – existing scripts keep working without changes.
 
@@ -178,6 +178,7 @@ the author). See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
 
 ## Credits
 
-Modern rewrite by Markus Debus (CITRO Computer), based on the `taskplanerCOM`
-UDF by allow2010 and prior work by Veronesi
+Markus Debus (CITRO Computer). CCTaskPlanerUDF is the successor of the author's own
+earlier `taskplanerCOM` UDF, published in the AutoIt forum under the user name allow2010
 ([AutoIt forum thread](https://www.autoitscript.com/forum/topic/135994-taskplanner-udf/)).
+The original UDF in turn built on prior work by Veronesi.

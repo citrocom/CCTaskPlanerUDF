@@ -11,7 +11,8 @@
 ;                  forwards internally to the new CCTaskPlanerUDF.
 ;                  Existing scripts that #include this file do NOT need to be changed.
 ; Author ........: Markus Debus (CITRO Computer)
-; Based on ......: taskplanerCOM UDF (allow2010) / prior work by Veronesi
+; History .......: replaces the author's own original taskplanerCOM UDF (AutoIt forum
+;                  user allow2010), which built on prior work by Veronesi
 ; Remarks .......: The previously required comerrorhandler.au3 is NO longer included -
 ;                  the new UDF has its own local COM error handling.
 ;                  NEW scripts should use the _CCTask* functions directly.

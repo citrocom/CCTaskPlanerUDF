@@ -27,8 +27,7 @@ displayed by works containing (or derived from) this software:
 Acknowledgements / prior work
 --------------------------------------------------------------------------
 
-This UDF is a modern rewrite based on earlier work by the AutoIt community:
-  - taskplanerCOM UDF by allow2010
-  - prior work by Veronesi
-  - AutoIt forum thread:
+This UDF is a modern rewrite and the successor of the author's own earlier
+taskplanerCOM UDF, published in the AutoIt forum under the user name allow2010:
     https://www.autoitscript.com/forum/topic/135994-taskplanner-udf/
+The original taskplanerCOM UDF in turn built on prior work by Veronesi.

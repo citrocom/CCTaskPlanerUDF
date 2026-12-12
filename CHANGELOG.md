@@ -19,8 +19,8 @@ project follows [Semantic Versioning](https://semver.org/).
 
 ## [1.0.0] – 2026-12-02
 
-First release. Modern rewrite of the original `taskplanerCOM` UDF for the
-Windows Task Scheduler 2.0 COM interface.
+First release. Modern rewrite of the author's own earlier `taskplanerCOM` UDF
+for the Windows Task Scheduler 2.0 COM interface.
 
 ### Added
 - `CCTaskPlanerUDF.au3` – standalone, self-contained UDF.
