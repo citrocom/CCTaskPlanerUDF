@@ -26,3 +26,7 @@ desktop.ini
 # temporary test exports (e.g. from _CCTaskExportXml)
 *.xml.tmp
 CCTaskB_export.xml
+
+# files created by the examples
+examples/Example05_Backup/
+examples/Example06_Autostart.log

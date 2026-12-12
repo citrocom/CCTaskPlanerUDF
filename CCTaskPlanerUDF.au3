@@ -28,7 +28,7 @@
 ; -------------------------------------------------------------------------------------------
 ; UDF version constant (can be queried by the main program)
 ; -------------------------------------------------------------------------------------------
-Global Const $CCTASKPLANER_UDF_VERSION = "1.0.0"
+Global Const $CCTASKPLANER_UDF_VERSION = "1.0.1"
 
 ; -------------------------------------------------------------------------------------------
 ; Error codes (returned via @error)
@@ -679,7 +679,7 @@ EndFunc   ;==>_CCTaskImportXml
 ;   $sEndTrigger    - optional end time (empty = none)
 ;   $iDaysOfWeek    - days of week (1=Sun,2=Mon,4=Tue,8=Wed,16=Thu,32=Fri,64=Sat; triggers 3/5 only)
 ;   $iDaysOfMonth   - days of month as bit mask (trigger 4 only); bit 2147483648 = last day
-;   $iMonthOfYear   - months as bit mask (1=Jan,2=Feb,4=Mar,...; trigger 4 only)
+;   $iMonthOfYear   - months as bit mask (1=Jan,2=Feb,4=Mar,...,4095=all; triggers 4/5)
 ;   $iWeeksOfMonth  - weeks of month (1=1st,2=2nd,4=3rd,8=4th,16=5th,32=last; trigger 5 only)
 ;   $iDaysInterval  - interval in days (trigger 2 only)
 ;   $sInterval      - repetition interval, e.g. "PT1H" (1 hour), "PT5M" (5 minutes)
@@ -780,6 +780,7 @@ Func _CCTaskCreate($sTaskName, $sDescription, $iTriggerEvent, $sStartTrigger, $s
 		Case $CCTASK_TRIGGER_MONTHLYDOW ; 5
 			$oTrigger.DaysOfWeek = $iDaysOfWeek
 			$oTrigger.WeeksOfMonth = $iWeeksOfMonth
+			If $iMonthOfYear <> 0 Then $oTrigger.MonthsOfYear = $iMonthOfYear
 	EndSwitch
 
 	If $bRepetitionEnabled Then

@@ -4,6 +4,19 @@ All notable changes to this project are documented in this file. The format
 is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] – 2026-12-12
+
+### Added
+- `examples/` folder with eight commented example scripts (basic usage, trigger
+  types, listing/inspecting tasks, start/stop/monitor, XML backup/restore, a
+  self-scheduling script, error handling, old API via the compatibility layer)
+  and a small shared helper `_ExampleCommon.au3`.
+
+### Fixed
+- `_CCTaskCreate` / `_CCTaskCreateEx`: `$iMonthOfYear` is now also applied to
+  trigger type 5 (monthly by day of week, e.g. "first Monday"); previously the
+  months were only used for trigger type 4.
+
 ## [1.0.0] – 2026-12-02
 
 First release. Modern rewrite of the original `taskplanerCOM` UDF for the

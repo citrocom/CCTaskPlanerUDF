@@ -24,6 +24,7 @@ old function names unchanged – existing scripts keep working without changes.
 | `taskplanerCOM.au3` | Compatibility layer with the old `_Task*` functions. |
 | `CCTaskPlanerUDF_test.au3` | Test script for the new UDF (output in the SciTE console). |
 | `taskplanerCOMtest.au3` | Test script for the compatibility layer (old API, output in the SciTE console). |
+| `examples/` | Example scripts demonstrating the UDF (see [Examples](#examples)). |
 
 ## Including the UDF
 
@@ -65,6 +66,26 @@ Else
     MsgBox(64, "OK", "Task created")
 EndIf
 ```
+
+## Examples
+
+The [`examples`](examples) folder contains commented example scripts. Open them in
+SciTE and press F5 – all output goes to the console. Examples that create tasks clean
+up after themselves and restart themselves elevated if necessary (see notes).
+
+| Script | Shows |
+|--------|-------|
+| [`Example_01_BasicTask.au3`](examples/Example_01_BasicTask.au3) | The basics: create a folder and a daily task, read its details, delete everything |
+| [`Example_02_TriggerTypes.au3`](examples/Example_02_TriggerTypes.au3) | All common trigger types incl. bit masks (days of week/month, months, weeks), "last day of month", "first Monday", repetition every 15 minutes, logon trigger |
+| [`Example_03_ListAndInspect.au3`](examples/Example_03_ListAndInspect.au3) | List existing tasks of a folder as a table, task details and XML definition (read only, no admin rights) |
+| [`Example_04_StartStopMonitor.au3`](examples/Example_04_StartStopMonitor.au3) | Start a task on demand, wait until it runs, stop it with a timeout, evaluate the last result, disable/enable |
+| [`Example_05_BackupRestoreXml.au3`](examples/Example_05_BackupRestoreXml.au3) | Back up all tasks of a folder as XML files and restore them into another folder |
+| [`Example_06_SelfScheduling.au3`](examples/Example_06_SelfScheduling.au3) | A script that registers itself as a logon task (`/install`, `/runnow`, `/status`, `/uninstall`) – compiled and uncompiled |
+| [`Example_07_ErrorHandling.au3`](examples/Example_07_ErrorHandling.au3) | Error handling: `@error` constants, HRESULT in `@extended`, `_CCTaskLastError()`, "access denied" without elevation |
+| [`Example_08_OldApiCompat.au3`](examples/Example_08_OldApiCompat.au3) | Using the old `_Task*` API via the compatibility layer and mixing it with the new functions |
+
+`_ExampleCommon.au3` is a small helper used by the examples (console output and
+self-elevation without losing the SciTE console output) – it is not part of the UDF.
 
 ## Function overview (new API)
 
